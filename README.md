@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+🌱 I'm a programmatic fanatic with 20 years of experience primarily working in banking and financial systems. I've worked at Amazon (AWS), Morgan Stanley, and Lab49 for different banking clients. I currently work at TD Securities, New York. 
+
+🔭 I like programming languages especially functional ones and statically typed. At work, I've used Java, TypeScript, Scala and Rust. On open source projects, I've worked on Frege (a Haskell on the JVM) and Idris, a dependently typed language. I designed REPL for Frege and I am currently working on compiler backend for Idris to bring Idris on the JVM.
+
+📫 How to reach me: [Linkedin](https://www.linkedin.com/in/marimuthu-madasamy)
 <!--
 **mmhelloworld/mmhelloworld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
